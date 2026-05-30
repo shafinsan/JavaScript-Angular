@@ -1,0 +1,14 @@
+# System files
+.DS_Store
+Thumbs.db
+*.log
+
+# IDE & Editor files
+.vscode/
+.idea/
+.gemini/
+
+# Dependency directories
+node_modules/
+dist/
+build/
